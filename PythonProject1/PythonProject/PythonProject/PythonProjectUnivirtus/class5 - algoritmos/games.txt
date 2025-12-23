@@ -1,0 +1,4 @@
+mario;nintendo
+mario;nintendo
+1;1
+zelda;nintendo
